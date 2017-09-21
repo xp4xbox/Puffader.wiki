@@ -4,5 +4,5 @@ Save the file, and run Persistence.ps1 in the same directory as the program.
 
 To uninstall persistence, simply run Remove Persistence.ps1.
 
-#### NOTE: If you do not have admin privileges on the target computer, instead use PersistenceNoAdmin.ps1 and Remove PersistenceNoAdmin.ps1. 
+#### If you do not have admin privileges on the target computer, instead use PersistenceNoAdmin.ps1 and Remove PersistenceNoAdmin.ps1. 
 ##### This is not recommended as the program will only run for one user and not the entire computer. And text files will not be hooked.
