@@ -1,4 +1,5 @@
 #### After you configure to file, the keylogger can be run by double clicking the .py file and stopped by pressing ctrl-rshift-h.
+#### NOTE: If you plan to send messages via email, be sure to [allow access for less secure apps](https://myaccount.google.com/lesssecureapps) in your gmail account.
 
 To use Puffader, you must first configure the settings in the file. So right-click and open the file with idle or any other editor. 
 
