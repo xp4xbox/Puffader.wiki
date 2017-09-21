@@ -34,8 +34,7 @@ strFtpUser = ""
 strFtpPass = ""
 strFtpRemotePath = "/"
 ```
-The next line: ```intCharPerSend = 1000```. Is used to configure how big you would like your log file to be before sending it in characters. Default is 1000 characters, roughly 100-200 words. 
-#### NOTE: If you plan to set messages at timed interval you can ignore this lines.
+The next line: ```intCharPerSend = 1000```. Is used to configure how big you would like your log file to be before sending it in characters. Default is 1000 characters, roughly 100-200 words. #### If you plan to set messages at timed interval you can ignore this lines.
 
 The next two lines are used if you plan on sending messages at timed intervals. By default it is disabled, but can be enabled by setting blnUseTime to "True". To change the time interval from default (2 min, 120 sec), set strTimePerSend for however long you would like the interval to be in seconds.
 ```
