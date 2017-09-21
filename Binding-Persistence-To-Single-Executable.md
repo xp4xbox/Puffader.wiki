@@ -14,3 +14,5 @@ If (-NOT ([Security.Principal.WindowsPrincipal] [Security.Principal.WindowsIdent
 5. Set visibility to "Invisible application", Working Directory to "Temporary Directory", Temporary Files to "Delete on exit". And check "overwrite existing files" and "add administrator manifest" (unless using NoAdmin) under Miscellaneous.
 6. Click "Include" and add the compiled keylogger.
 7. Click "Compile".
+
+![alt text](https://i.imgur.com/7Tiy3NE.png)
