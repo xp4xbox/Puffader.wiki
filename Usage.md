@@ -1,6 +1,6 @@
-To use Puffader, you must first configure the settings in the file. So right-click and open the file with idle or any other editor. 
-
 #### After you configure to file, the keylogger can be run by double clicking the .py file and stopped by pressing ctrl-rshift-h.
+
+To use Puffader, you must first configure the settings in the file. So right-click and open the file with idle or any other editor. 
 
 The only lines you have to pay attention to is lines 12-27. Here is what it should look like when you first open the file:
 
