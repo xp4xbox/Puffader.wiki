@@ -8,11 +8,11 @@ If (-NOT ([Security.Principal.WindowsPrincipal] [Security.Principal.WindowsIdent
     exit
 }
 ```
-2. Add this line to the end of the file ```Start-Process $strFileName```
-3. Download the [ps1 to exe converter](http://www.f2ko.de/en/p2e.php)
+2. Add this line to the end of the file ```Start-Process $strFileName```.
+3. Download the [ps1 to exe converter](http://www.f2ko.de/en/p2e.php).
 4. Run the portable version and open Persistence.ps1
 5. Set visibility to "Invisible application", Working Directory to "Temporary Directory", Temporary Files to "Delete on exit". And check "overwrite existing files" and "add administrator manifest" (unless using NoAdmin) under Miscellaneous.
 6. Click "Include" and add the compiled keylogger.
-7. Click "Compile"
+7. Click "Compile".
 
 https://i.imgur.com/oZrNgC2.png
