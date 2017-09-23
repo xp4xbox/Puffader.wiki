@@ -1,7 +1,7 @@
 #### After you configure to file, the program can be stopped by pressing ctrl-rshift-h.
 ##### If you plan to send messages via email, be sure to [allow access for less secure apps](https://myaccount.google.com/lesssecureapps) in your gmail account.
 
-To use Puffader, you must first configure the settings in the file. So right-click and open the file with idle or any other editor. 
+To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
 The only lines you have to pay attention to is lines 12-27. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
 
