@@ -26,6 +26,6 @@ Theses lines below are used if you plan on sending messages at timed intervals. 
 blnUseTime = "False"
 strTimePerSend = 120
 ```
-This line ```blnStoreLocal = "False"``` can be simply set to True if you prefer to store logs locally rather than sending them.
+This line ```blnStoreLocal = "False"``` can be simply set to True if you prefer to store logs locally rather than sending them. If you enable this, the logs will be store to a text file called winlog.txt.
 
 The last line: ```blnBackRemove = "False"```, does exactly what the comment says, removes last key in log if user presses backspace. So if you prefer this to happen change the value from "False" to "True".
