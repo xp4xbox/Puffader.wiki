@@ -3,7 +3,7 @@
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
-The only lines you have to pay attention to are `12-27`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
+The only lines you have to pay attention to are `21-37`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
 
 The first two lines configure you gmail and password if you prefer to send messages via email.
 ```
@@ -24,6 +24,8 @@ strFtpRemotePath = "/"
 Theses lines below are used if you plan on sending messages at timed intervals. To enable it, change blnUseTime to "True" and set strTimePerSend for however long you would like the interval to be in seconds.
 ```
 blnUseTime = "False"
-strTimePerSend = 120 
+strTimePerSend = 120
 ```
+This line ```blnStoreLocal = "False"``` can be simply set to True if you prefer to store logs locally rather than sending them.
+
 The last line: ```blnBackRemove = "False"```, does exactly what the comment says, removes last key in log if user presses backspace. So if you prefer this to happen change the value from "False" to "True".
