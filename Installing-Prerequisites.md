@@ -1,11 +1,9 @@
 Puffader Requires:
-* [Python3](https://www.python.org/)
-* [Pyhook](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyhook)
+* [Python 2.7](https://www.python.org/downloads)
+* [Pyhook](https://sourceforge.net/projects/pyhook/files/pyhook/1.5.1/)
 * [Pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)
 
-#### NOTE: [Python 3.4](https://www.python.org/downloads/release/python-344/) is required if you plan on using py2exe (recommended).
-
-1. Install Python3 (3.5 or later) if it is not already installed. Be sure to include pip in the installation.
+1. Install Python 2.7 if it is not already installed. Be sure to include pip in the installation.
 2. Download and install the correct version of Pywin32 for your python setup.
-3. Download the correct version of Pyhook and install it with ```python -m pip install <path to file>```.
+3. Download and install the correct version of Pyhook.
 
