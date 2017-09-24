@@ -1,5 +1,5 @@
 #### After you configure to file, the program can be stopped by pressing ctrl-rshift-h.
-#### Optionally the program may be ran as a .pyw file for debugging.
+#### Optionally the program may be ran as well as a .pyw file for debugging.
 ##### If you plan to send messages via email, be sure to [allow access for less secure apps](https://myaccount.google.com/lesssecureapps) in your gmail account.
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
