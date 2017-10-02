@@ -29,8 +29,7 @@ blnUseTime = "False"
 strTimePerSend = 120
 ```
 This line ```blnStoreLocal = "False"``` can be simply set to True if you prefer to store logs/screens locally rather than sending them. If you enable this, set ```strLogFile = ""``` to the path for your log file.
-> NOTE: Be sure you choose a path that does not need admin access to write to. As well if you are running the program on more than one user, set a path that can be globally accessed such as c:/temp.
-> NOTE: Always use `/` for directory's instead of `\`
+> NOTE: Be sure you choose a path that does not need admin access to write to. As well if you are running the program on more than one user, set a path that can be globally accessed such as c:/temp. Always use `/` for directory's instead of `\`
 
 The next line ```blnLogClick = "False"``` can be set to True to log window mouse clicks.
 ```blnBackRemove = "False"```, does exactly what the comment says, removes last key in log if user presses backspace. So if you prefer this to happen change the value from "False" to "True".
