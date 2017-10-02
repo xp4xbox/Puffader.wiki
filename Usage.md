@@ -38,8 +38,3 @@ Theses three lines are for configuring screenshots. So if you would like to capt
 > NOTE: Be sure to not include final slash in the dir name.
 
 The final line ```intScrTime = 120``` can be set for time to capture logs in seconds.
-```
-blnScrShot = "False"
-strScrDir = ""
-intScrTime = 120
-```
