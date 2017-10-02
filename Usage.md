@@ -36,6 +36,7 @@ The next line ```blnLogClick = "False"``` can be set to True to log window mouse
 
 Theses three lines are for configuring screenshots. So if you would like to capture screens, change ```blnScrShot``` to True. ```strScrDir``` is used if you are storing logs/screens locally, so if so, set it to a globally accessible dir such as `c:/temp`.
 > NOTE: Be sure to not include final slash in the dir name.
+
 The final line (```intScrTime = 120```) can be set for time to capture logs in seconds.
 ```
 blnScrShot = "False"
