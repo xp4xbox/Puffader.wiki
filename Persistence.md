@@ -1,4 +1,4 @@
-## Persistence is no longer supported.
+# Persistence is no longer supported. Please use startup feature built into program instead.
 
 > To uninstall persistence, simply run Remove Persistence.ps1.
 
