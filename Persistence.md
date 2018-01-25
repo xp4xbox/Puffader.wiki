@@ -1,3 +1,5 @@
+## Persistence is no longer support.
+
 > To uninstall persistence, simply run Remove Persistence.ps1.
 
 Installing persistence will allow the program to run at startup as well anytime a user opens a text file. 
