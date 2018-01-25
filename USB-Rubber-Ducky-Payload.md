@@ -1,3 +1,5 @@
+## This playload is no longer supported.
+
 1. Zip the compiled .exe's folder and upload it to any file sharing service.
 2. Edit [payload.ps1](https://github.com/xp4xbox/Puffader/blob/master/USB_Rubber_Ducky_Payload/payload.ps1) setting `$url` to be the direct link to the .zip. `$ZipName` to be the .zip name and `$strFileDir` to be the folder name inside the .zip file.
 3. Upload your payload.ps1 as well.
