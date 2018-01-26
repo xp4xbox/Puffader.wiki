@@ -1,7 +1,9 @@
 #### NOTE:
 * ##### After you configure to file, the program can be stopped by pressing ctrl-rshift-h.
 * ##### Optionally the program may be ran as well as a .pyw file for debugging.
-* ##### If you plan to send messages via email, be sure to [allow access for less secure apps](https://myaccount.google.com/lesssecureapps) in your gmail account.
+* #### If you ever set the program to run at startup and want to remove it, open regedit and navigate to `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` and delete the value `MicrosoftUpdate`.
+* ##### If you plan to send messages via email, be sure to [allow access for less secure apps]
+(https://myaccount.google.com/lesssecureapps) in your gmail account.
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
