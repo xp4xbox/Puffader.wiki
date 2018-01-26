@@ -7,7 +7,7 @@
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
-The only lines you have to pay attention to are `22-45`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
+The only lines you have to pay attention to are `22-47`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
 
 The first two lines configure you gmail and password if you prefer to send messages via email.
 ```
@@ -39,4 +39,7 @@ The next line ```blnLogClick = "False"``` can be set to True to log window mouse
 Theses three lines are for configuring screenshots. So if you would like to capture screens, change ```blnScrShot``` to True. ```strScrDir``` is used if you are storing logs/screens locally, so if so, set it to a globally accessible dir such as `c:/temp`.
 > NOTE: Be sure to not include final slash in the dir name.
 
-The final line ```intScrTime = 120``` can be set for time to capture logs in seconds.
+```intScrTime = 120``` can be set for time to capture logs in seconds.
+
+The final line `blnAddToStartup` can be simply set to true to make the program run everytime the computer starts up for current user.
+
