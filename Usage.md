@@ -41,5 +41,5 @@ Theses three lines are for configuring screenshots. So if you would like to capt
 
 The next line ```blnLogClick = "False"``` can be set to True to log window mouse clicks.
 
-The final line `blnAddToStartup` can be simply set to true to make the program run everytime the computer starts up for current user.
+The final line `blnAddToStartup` can be simply set to True to make the program run everytime the computer starts up for current user.
 
