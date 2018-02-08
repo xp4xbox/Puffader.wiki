@@ -1,6 +1,6 @@
 #### NOTE:
 * ##### You can only choose one method for storing/sending logs, default is by email.
-* ##### After you configure to file, the program can be stopped by pressing ctrl-rshift-h.
+* ##### After you configure to file, the program can be stopped by pressing ctrl-rshift-lshift-h.
 * ##### Optionally the program may be ran as well as a .pyw file for debugging.
 * ##### If you ever set the program to run at startup and want to remove it, open regedit and navigate to `HKCU\Software\Microsoft\Windows\CurrentVersion\Run` and delete the value `MicrosoftUpdate`.
 * ##### If you plan to send messages via email, be sure to [allow access for less secure apps]
@@ -43,5 +43,4 @@ The next line ```blnLogClick = "False"``` can be set to True to log window mouse
 
 `blnAddToStartup` can be simply set to True to make the program run everytime the computer starts up for current user.
 
-Finally `blnLogClipboard` can also be set to True to log clipboard data
-
+Finally `blnLogClipboard` can also be set to True to log clipboard data.
