@@ -8,7 +8,7 @@
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
-The only lines you have to pay attention to are `23-48`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
+The only lines you have to pay attention to are `23-49`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
 
 The first two lines configure you gmail and password if you prefer to send messages via email.
 ```
@@ -43,4 +43,6 @@ The next line ```blnLogClick = "False"``` can be set to True to log window mouse
 
 `blnAddToStartup` can be simply set to True to make the program run everytime the computer starts up for current user.
 
-Finally `blnLogClipboard` can also be set to True to log clipboard data.
+`blnLogClipboard` can also be set to True to log clipboard data.
+
+`blnMelt = "False"` can be changed to True so that the file melts on execution.
