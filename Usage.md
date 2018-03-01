@@ -7,7 +7,7 @@
 
 To use Puffader, you must first configure the settings in the file. So open the file in any editor.
 
-The only lines you have to pay attention to are `23-49`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
+The only lines you have to pay attention to are `18-37`. Any variable which has prefix of "bln" Can be changed to either "True" or "False".
 
 The first two lines configure you gmail and password if you prefer to send messages via email.
 ```
