@@ -14,15 +14,7 @@ The first two lines configure you gmail and password if you prefer to send messa
 strEmailAc = "email@gmail.com"
 strEmailPass = "pass"
 ```
-The next 6 lines are for configuring sending messages via ftp instead of email. By default it is disabled but can be re-enabled by making "blnFTP" "True".
-```
-blnFTP = "False"
-strFtpServer = ""
-intFtpPort = 21
-strFtpUser = ""
-strFtpPass = ""
-strFtpRemotePath = "/"
-```
+
 ```intCharPerSend = 1000``` is used to configure how big you would like your log file to be before sending/storing it in characters. Default is roughly 200 words. This line will be ignored if you decide to send messages using timed intervals.
 
 Theses lines below are used if you plan on sending/storing messages at timed intervals. To enable it, change blnUseTime to "True" and set strTimePerSend for however long you would like the interval to be in seconds.
