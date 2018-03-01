@@ -3,9 +3,11 @@ To compile the program as a standalone executable you can use Py2Exe or cx_Freez
 1. **(Optional)** Add this code to Puffader.py `sys.stderr = None` after the import statements to ensure no errors will show. eg.
 
 ```
-except ImportError:
-    print("required pyhook, pywin32 and pyautogui")
-    exit()
+import smtplib, time, os, threading, sys, subprocess, pythoncom, pyHook, pyautogui
+import win32console, win32gui, win32event, win32api, winerror, win32clipboard
+from sys import exit; from urllib2 import urlopen; from shutil import copyfile
+from email.MIMEMultipart import MIMEMultipart; from email.MIMEImage import MIMEImage; from _winreg import *
+from pyHook import GetKeyState, HookConstants
 
 sys.stderr = None
 ```
