@@ -7,7 +7,7 @@ Puffader Requires:
 First install Python 2.7 if it is not already installed.
 
 ### Method 1
-1. Download the repository using github or git eg. git clone https://github.com/xp4xbox/Puffader
+1. Download the repository using github or git eg. `git clone https://github.com/xp4xbox/Puffader`
 2. Install the modules by running `python -m pip install requirements.txt`
 
 ### Method2
