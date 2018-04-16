@@ -5,7 +5,13 @@ Puffader Requires:
 * [PyAutoGui](https://pypi.python.org/pypi/PyAutoGUI)
 
 1. Install Python 2.7 if it is not already installed.
-2. Download and install the correct version of Pywin32 for your python setup.
-3. Download and install the correct version of Pyhook.
-4. Install PyAutoGui with [pip](https://bootstrap.pypa.io/get-pip.py). ```pip install pyautogui```.
+
+### Method 1
+1. Download the repository using github or git eg.git clone https://github.com/xp4xbox/Puffader
+2. Install the modules by running `python -m pip install requirements.txt`
+
+### Method2
+1. Download and install the correct version of Pywin32 for your python setup.
+2. Download and install the correct version of Pyhook.
+3. Install PyAutoGui with [pip](https://bootstrap.pypa.io/get-pip.py). ```python -m pip install pyautogui```.
 
