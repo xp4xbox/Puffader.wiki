@@ -4,7 +4,7 @@ Puffader Requires:
 * [Pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)
 * [PyAutoGui](https://pypi.python.org/pypi/PyAutoGUI)
 
-1. Install Python 2.7 if it is not already installed.
+First install Python 2.7 if it is not already installed.
 
 ### Method 1
 1. Download the repository using github or git eg.git clone https://github.com/xp4xbox/Puffader
