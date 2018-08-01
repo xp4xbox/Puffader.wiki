@@ -1,4 +1,6 @@
-To compile the program as a standalone executable you can use Py2Exe or cx_Freeze.
+>NOTE: Never scan compiled .exe's with Virus Total, NoDistribute or any other online public scan sites.
+
+To compile the program as a standalone executable you can use Py2Exe.
 
 1. **(Optional)** Add this code to Puffader.py `sys.stderr = None` after the import statements to ensure no errors will show. eg.
 
