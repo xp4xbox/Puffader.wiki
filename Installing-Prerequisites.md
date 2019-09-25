@@ -1,4 +1,4 @@
-Puffader Requires:
+Puffader Requires 32 bit versions:
 * [Python 2.7](https://www.python.org/downloads)
 * [Pyhook](https://sourceforge.net/projects/pyhook/files/pyhook/1.5.1/)
 * [Pywin32](https://sourceforge.net/projects/pywin32/files/pywin32/)
